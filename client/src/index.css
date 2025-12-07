@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-secondary: #fbbf24;
+}
+
+
+* {
+  font-family: outfit;
+}
+
+
+.font-playfair {
+  font-family: play fair !important;
+}
